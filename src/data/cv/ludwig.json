@@ -3,7 +3,7 @@
   "title": "Senior Ecosystem Architect, Platform Strategy",
   "headline": "Applied AI, Agents & MCP · 10+ yrs Enterprise Pre-Sales",
   "location": "Zürich, Switzerland",
-  "summary": "Pre-sales architect with 10+ years helping large pharma/life-sciences and manufacturing enterprises turn new technology into production systems their people actually use. At Dataiku I helped build Dataiku Headless, an Anthropic-verified Claude Code plugin with a Python MCP server that lets coding agents work inside a governed data platform. Before that: applied-AI pre-sales for Swiss pharma (RAG, agents, automated LLM evaluation on customer data) and about eight years at Tableau/Salesforce on $5–10M ACV deals, including one of Tableau's largest European deployments (35k users). I build my own products with Claude Code and want to help Swiss and European enterprises deploy Claude safely and reliably, from first technical discovery to production.",
+  "summary": "Pre-sales architect with 10+ years helping large pharma/life-sciences and manufacturing enterprises turn new technology into production systems their people actually use. At Dataiku I helped build Dataiku Headless, a coding-agent plugin with a Python MCP server that lets coding agents work inside a governed data platform. Before that: applied-AI pre-sales for Swiss pharma (RAG, agents, automated LLM evaluation on customer data) and about eight years at Tableau/Salesforce on $5–10M ACV deals, including one of Tableau's largest European deployments (35k users). I build my own products with AI coding agents and want to help Swiss and European enterprises deploy AI agents safely and reliably, from first technical discovery to production.",
   "cvPdf": "/ludwig-ehlert-cv.pdf",
   "links": {
     "email": "ludwig.ehlert@gmail.com",
@@ -147,7 +147,7 @@
     {
       "name": "AI",
       "items": [
-        "Claude Code",
+        "AI coding agents",
         "Codex",
         "Cursor",
         "MCP",
@@ -185,12 +185,12 @@
     {
       "name": "findsnow.ai",
       "href": "https://findsnow.ai",
-      "description": "Open cross-country ski trails in Switzerland, built with Claude Code"
+      "description": "Open cross-country ski trails in Switzerland, built with AI coding agents"
     },
     {
       "name": "extrablue.app",
       "href": "https://extrablue.app",
-      "description": "Waxing journal and community for cross-country skiers, built with Claude Code"
+      "description": "Waxing journal and community for cross-country skiers, built with AI coding agents"
     },
     {
       "name": "theunhooked.life",
