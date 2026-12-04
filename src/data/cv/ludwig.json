@@ -18,7 +18,7 @@
           "title": "Senior Ecosystem Architect, Platform Strategy",
           "period": "Mar 2026 – Present",
           "bullets": [
-            "Helped build and launch Dataiku Headless, which lets coding agents like Claude Code, Codex and Cursor build Dataiku projects over MCP inside a governed platform",
+            "Helped build and launch Dataiku Headless, which lets coding agents like Claude Code, Codex and Grok Build build Dataiku projects over MCP inside a governed platform",
             "Contributed Python code to the Headless MCP server and agent plugin, now listed as Anthropic-verified in Claude's plugin directory",
             "Responsible for the technical integration of Dataiku's platform with AWS and Databricks"
           ]
@@ -149,7 +149,7 @@
       "items": [
         "AI coding agents",
         "Codex",
-        "Cursor",
+        "Grok Build",
         "MCP",
         "AI agents",
         "RAG",
